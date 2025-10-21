@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <string name="app_name">Libareo Student App</string>
+    <string name="btn_save">Save Student</string>
+    <string name="hint_grade">Enter Grade</string>
+    <string name="hint_name">Enter Student Name</string>
+    <string name="msg_enter_both">Please enter both name and grade</string>
+    <string name="msg_saved">Student Saved!</string>
+    <style name="Theme.LibareoStudentApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">@android:color/transparent</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Libareo Student App</string>
+    <string name="hint_name">Enter Student Name</string>
+    <string name="hint_grade">Enter Grade</string>
+    <string name="btn_save">Save Student</string>
+    <string name="msg_enter_both">Please enter both name and grade</string>
+    <string name="msg_saved">Student Saved!</string>
+</resources>

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.libareostudentapp-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.libareostudentapp-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.libareostudentapp-debug-4:/layout_item_student.xml.flat",
+        "source": "com.example.libareostudentapp-main-6:/layout/item_student.xml"
+    }
+]

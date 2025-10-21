@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+color purple_500
+color purple_700
+color teal_200
+id btnSave
+id editGrade
+id editName
+id recyclerView
+id textGrade
+id textName
+layout activity_main
+layout item_student
+string app_name
+string btn_save
+string hint_grade
+string hint_name
+string msg_enter_both
+string msg_saved
+style Theme.LibareoStudentApp

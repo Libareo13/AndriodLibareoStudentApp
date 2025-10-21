@@ -1,0 +1,8 @@
+// Root build.gradle (works with Gradle 8.7 and AGP 8.5+)
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}
+
+tasks.register("clean", Delete) {
+    delete(rootProject.buildDir)
+}
